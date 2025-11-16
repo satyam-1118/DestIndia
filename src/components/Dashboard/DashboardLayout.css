@@ -1,0 +1,12 @@
+.dashboard-layout {
+    display: flex;
+  }
+  
+  .dashboard-content {
+    margin-left: 250px; /* Matches the Sidebar width */
+    padding: 2rem;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+  }
+  

@@ -1,0 +1,158 @@
+.filter-sidebar {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 320px;
+    height: 100vh;
+    background: white;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .filter-sidebar.open {
+    right: 0;
+  }
+  
+  .filter-header {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .filter-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  .close-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+  }
+  
+  .filter-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+  }
+  
+  .filter-section {
+    margin-bottom: 24px;
+  }
+  
+  .filter-section h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  
+  .category-group {
+    margin-bottom: 12px;
+  }
+  
+  .category-toggle {
+    width: 100%;
+    text-align: left;
+    padding: 8px 0;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+  .subcategories-list {
+    padding-left: 16px;
+  }
+  
+  .subcategory-group {
+    margin-top: 8px;
+  }
+  
+  .subcategory-group h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #666;
+  }
+  
+  .items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .filter-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .filter-checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+  }
+  
+  .filter-actions {
+    padding: 16px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 8px;
+  }
+  
+  .apply-button, .clear-button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+  .apply-button {
+    background: #000;
+    color: white;
+  }
+  
+  .clear-button {
+    background: #f5f5f5;
+    color: #000;
+  }
+  
+  .apply-button:hover {
+    background: #333;
+  }
+  
+  .clear-button:hover {
+    background: #eee;
+  }
+  
+  /* Scrollbar styling */
+  .filter-content::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .filter-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  
+  .filter-content::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+  }
+  
+  .filter-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }

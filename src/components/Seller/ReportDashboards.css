@@ -1,0 +1,226 @@
+/* Main container styles */
+.min-h-screen {
+    background: #f0f2f5;
+    background-image: 
+      radial-gradient(at 50% 0%, rgba(155, 207, 255, 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(255, 155, 155, 0.1) 0px, transparent 50%);
+  }
+  
+  /* Row container styles */
+  .max-w-7xl {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Section card styles */
+  .shadow-md {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  /* Section header styles */
+  .text-xl.font-semibold {
+    color: #1a237e;
+    font-weight: 700;
+    font-size: 1.5rem;
+    padding: 1.5rem;
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    border-bottom: 2px solid #e0e7ff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Dashboard metrics grid */
+  .space-y-6 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  
+  /* Metric section styles */
+  .space-y-6 > div {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+  }
+  
+  .space-y-6 > div:hover {
+    transform: translateY(-2px);
+  }
+  
+  /* Section headers */
+  .text-lg.font-medium {
+    color: #3949ab;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e0e7ff;
+    position: relative;
+  }
+  
+  .text-lg.font-medium::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(to right, #3949ab, #5c6bc0);
+  }
+  
+  /* Metric row styles */
+  .MetricRow {
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    background: #f8fafc;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .MetricRow:hover {
+    background: #f0f7ff;
+  }
+  
+  .MetricRow .text-gray-600 {
+    font-size: 0.95rem;
+    color: #4b5563;
+    flex: 1;
+  }
+  
+  .MetricRow .font-medium {
+    font-weight: 600;
+    color: #1e40af;
+    padding-left: 1rem;
+  }
+  
+  /* Reports section styles */
+  .ReportLink {
+    background: white;
+    padding: 1rem 1.5rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .ReportLink:hover {
+    background: #f0f7ff;
+    border-color: #3b82f6;
+    transform: translateX(10px);
+  }
+  
+  .ReportLink .text-blue-600 {
+    color: #2563eb;
+    font-weight: 500;
+    position: relative;
+    padding-left: 24px;
+  }
+  
+  .ReportLink .text-blue-600::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+  
+  .ReportLink:hover .text-blue-600::before {
+    opacity: 1;
+    left: 8px;
+  }
+  
+  /* Expand/Collapse animation */
+  .p-4.border-t {
+    animation: expandSection 0.3s ease-out;
+  }
+  
+  @keyframes expandSection {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Icons */
+  .w-5.h-5 {
+    color: #3949ab;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Breadcrumb */
+  .text-lg.text-gray-700 {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+    font-weight: 500;
+  }
+  
+  /* Footer */
+  .text-center.text-sm.text-gray-500 {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .space-y-6 {
+      grid-template-columns: 1fr;
+    }
+    
+    .shadow-md {
+      margin: 1rem;
+      border-radius: 12px;
+    }
+    
+    .text-xl.font-semibold {
+      padding: 1rem;
+      font-size: 1.25rem;
+    }
+  }
+  
+  /* Dark mode */
+  @media (prefers-color-scheme: dark) {
+    .min-h-screen {
+      background: white;
+    }
+   
+    .text-xl.font-semibold {
+      background: linear-gradient(to right, #676ed7, #2d2d2d);
+      color: #e0e7ff;
+    }
+    
+ 
+    
+    .text-gray-600,
+    .text-gray-700 {
+      color: #a0aec0;
+    }
+    
+    .ReportLink:hover {
+      background: rgba(59, 130, 246, 0.1);
+    }
+  }

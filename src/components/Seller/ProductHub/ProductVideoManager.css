@@ -1,0 +1,22 @@
+/* ProductVideoManager.css */
+.file-item {
+    transition: all 0.2s ease;
+  }
+  
+  button {
+    transition: all 0.2s ease-in-out;
+  }
+  
+  button:active {
+    transform: scale(0.98);
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loading-spinner {
+    animation: spin 1s linear infinite;
+  }

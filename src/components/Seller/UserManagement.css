@@ -1,0 +1,178 @@
+/* Admin User Management Styles */
+.admin-user-management-container {
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  /* Page Header */
+  .admin-page-header {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px white;
+  }
+  
+  .admin-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .admin-breadcrumb-item {
+    font-size: 14px;
+    color: #4a5568;
+  }
+  
+  .admin-breadcrumb-item.active {
+    color: #2c5282;
+    font-weight: 600;
+  }
+  
+  .admin-breadcrumb-separator {
+    color: #718096;
+  }
+  
+  /* Search Container */
+  .admin-search-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+  }
+  
+  .admin-search-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  .admin-form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .admin-form-label {
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #2d3748;
+  }
+  
+  .admin-form-input,
+  .admin-form-select {
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .admin-form-input:focus,
+  .admin-form-select:focus {
+    outline: none;
+    border-color: #3182ce;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+  }
+  
+  .admin-form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+  }
+  
+  .admin-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .admin-btn-primary {
+    background-color: #3182ce;
+    color: white;
+    border: none;
+  }
+  
+  .admin-btn-primary:hover {
+    background-color: #2c5282;
+  }
+  
+  .admin-btn-secondary {
+    background-color: #edf2f7;
+    color: #4a5568;
+    border: 1px solid #e2e8f0;
+  }
+  
+  .admin-btn-secondary:hover {
+    background-color: #f7fafc;
+  }
+  
+  .admin-add-user-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+  }
+  
+  .admin-btn-add-user {
+    background-color: #48bb78;
+    color: white;
+    border: none;
+  }
+  
+  .admin-btn-add-user:hover {
+    background-color: #38a169;
+  }
+  
+  /* Responsive Design */
+  @media screen and (max-width: 1200px) {
+    .admin-search-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    .admin-search-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .admin-form-actions {
+      flex-direction: column;
+    }
+  
+    .admin-btn {
+      width: 100%;
+    }
+  }
+  
+  /* Accessibility Enhancements */
+  .admin-btn:focus {
+    outline: 2px solid #3182ce;
+    outline-offset: 2px;
+  }
+  
+  /* Optional Dark Mode Support */
+  @media (prefers-color-scheme: dark) {
+    .admin-user-management-container {
+      background-color: white;
+    }
+  
+    .admin-page-header,
+    .admin-search-container {
+      background-color: white;
+    }
+  
+    .admin-form-input,
+    .admin-form-select {
+      border-color: #718096;
+      color: #e2e8f0;
+    }
+  
+    .admin-breadcrumb-item {
+      color: black;
+    }
+  }

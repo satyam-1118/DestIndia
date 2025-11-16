@@ -1,0 +1,195 @@
+.sidebar {
+    width: 256px;
+    height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar-content {
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* Header Section */
+.header-item {
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.header-item .icon {
+    color: #2563eb;  /* blue-600 */
+    margin-right: 12px;
+}
+
+.header-item span {
+    font-weight: 600;
+    color: #374151;  /* gray-700 */
+}
+
+/* Menu Items */
+.menu-item {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    color: #374151;  /* gray-700 */
+    transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #f9fafb;  /* gray-50 */
+}
+
+.menu-item .item-content {
+    display: flex;
+    align-items: center;
+}
+
+.menu-item .icon {
+    color: #4b5563;  /* gray-600 */
+    margin-right: 12px;
+    width: 20px;
+    height: 20px;
+}
+
+.menu-item .chevron {
+    color: #9ca3af;  /* gray-400 */
+    width: 16px;
+    height: 16px;
+}
+
+/* Footer Section */
+.sidebar-footer {
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Active States */
+.menu-item.active {
+    background-color: #f3f4f6;  /* gray-100 */
+}
+
+/* Submenu Styles */
+.submenu {
+    display: none;
+    padding-left: 48px;
+    background-color: #f9fafb;  /* gray-50 */
+}
+
+.submenu.open {
+    display: block;
+}
+
+.submenu .menu-item {
+    padding: 8px 16px;
+}
+
+/* Custom Scrollbar */
+.sidebar-content::-webkit-scrollbar {
+    width: 4px;
+}
+
+.sidebar-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.chevron.rotate {
+    transform: rotate(90deg);
+    transition: transform 0.2s ease;
+}
+
+.menu-item .chevron {
+    transition: transform 0.2s ease;
+}
+
+.submenu {
+    background-color: #f9fafb;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-out;
+}
+
+.submenu.open {
+    max-height: 500px; /* Adjust this value based on your content */
+    transition: max-height 0.3s ease-in;
+}
+
+.chevron.rotate {
+    transform: rotate(90deg);
+    transition: transform 0.2s ease;
+}
+
+.menu-item .chevron {
+    transition: transform 0.2s ease;
+}
+
+.submenu {
+    background-color: #f9fafb;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-out;
+}
+
+.submenu.open {
+    max-height: 500px;
+    transition: max-height 0.3s ease-in;
+}
+
+.submenu-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px 8px 10px;
+    color: #4b5563;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submenu-item:hover {
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+.submenu-icon {
+    margin-right: 12px;
+    color: #6b7280;
+}
+
+.submenu-item span {
+    font-size: 14px;
+}
+
+/* Add to your existing Sidebar.css */
+.submenu-item.active {
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+.submenu-item.active .submenu-icon {
+    color: #2563eb;
+}
+
+.menu-item.active {
+    background-color: #f3f4f6;
+}
+
+.menu-item.active .icon,
+.menu-item.active span {
+    color: #2563eb;
+}

@@ -1,0 +1,230 @@
+/* AllOrdersPage.css */
+
+/* Page Layout */
+.page-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+  }
+  
+  /* Sidebar Wrapper */
+  .sidebar-wrapper {
+    width: 250px;
+    flex-shrink: 0;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 10;
+  }
+  
+  /* Main Content */
+  .main-content {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+  }
+  
+  /* Orders Container */
+  .orders-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+  }
+  
+  .orders-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  /* Orders Controls */
+  .orders-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .search-container {
+    flex: 1;
+    max-width: 500px;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .search-input:focus {
+    outline: none;
+    border-color: #f16a22;
+    box-shadow: 0 0 0 2px rgba(241, 106, 34, 0.2);
+  }
+  
+  .filter-button {
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .filter-button:hover {
+    background-color: #f5f5f5;
+  }
+  
+  /* Orders Grid */
+  .orders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  /* Order Card */
+  .order-card {
+    display: block;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .order-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .order-image {
+    height: 180px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .order-image img {
+    max-width: 100%;
+    max-height: 160px;
+    object-fit: contain;
+  }
+  
+  .order-details {
+    padding: 15px;
+  }
+  
+  .order-details h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .order-category {
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  .order-price {
+    font-size: 20px;
+    font-weight: 600;
+    color: #f16a22;
+    margin-bottom: 12px;
+  }
+  
+  .order-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+  
+  .meta-label {
+    color: #666;
+  }
+  
+  .order-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+  }
+  
+  .order-added {
+    color: #666;
+  }
+  
+  /* Status badges */
+  .order-status {
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  .status-active {
+    background-color: #e6ffed;
+    color: #52c41a;
+  }
+  
+  .status-out-of-stock {
+    background-color: #fff1f0;
+    color: #f5222d;
+  }
+  
+  /* No orders found */
+  .no-orders {
+    text-align: center;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-top: 20px;
+  }
+  
+  .no-orders p {
+    color: #666;
+    font-size: 16px;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 992px) {
+    .page-container {
+      flex-direction: column;
+    }
+    
+    .sidebar-wrapper {
+      width: 100%;
+      height: auto;
+      position: relative;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .orders-controls {
+      flex-direction: column;
+    }
+    
+    .search-container {
+      max-width: 100%;
+      margin-bottom: 10px;
+    }
+    
+    .orders-grid {
+      grid-template-columns: 1fr;
+    }
+  }

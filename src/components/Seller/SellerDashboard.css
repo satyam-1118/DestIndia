@@ -1,0 +1,418 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+/* Top Header Styles */
+.top-header {
+  width: 100%;
+  background-color: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.top-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  width: 100%;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.email-info {
+  display: flex;
+  align-items: center;
+  color: #4b5563;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.email-info:hover {
+  background-color: #e5e7eb;
+}
+
+.download-links {
+  display: flex;
+  gap: 24px;
+}
+
+.download-link {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #4b5563;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.download-link:hover {
+  background-color: #e5e7eb;
+  color: #676ed7;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+}
+
+.pdf-icon {
+  color: #ef4444;
+}
+
+.notification-btn {
+  background-color: #676ed7;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.notification-btn:hover {
+  background-color: #676ed7;
+}
+
+.account-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #676ed7;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.account-btn .icon {
+  width: 18px;
+  height: 18px;
+  color: white;
+}
+
+.account-btn .text {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.account-btn:hover {
+  background-color: #676ed7;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #4b5563;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #e5e7eb;
+  color: #676ed7;
+}
+
+/* Main Header Styles */
+.main-header {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  width: 100%;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 460px;
+}
+
+.company-logo {
+  height: 40px;
+  width: auto;
+  cursor: pointer;
+}
+
+.profile-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.profile-progress:hover {
+  background-color: #f3f4f6;
+}
+
+.progress-bar {
+  width: 120px;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 100%;
+  height: 100%;
+  background-color: #22c55e;
+  border-radius: 9999px;
+}
+
+.progress-text {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.last-login {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.user-info:hover {
+  background-color: #f3f4f6;
+}
+
+.welcome-text {
+  color: #f97316;
+  font-weight: 500;
+}
+
+.seller-id {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.score-section {
+  font-size: 14px;
+}
+
+.report-link {
+  color: #676ed7;
+  text-decoration: none;
+  display: block;
+  margin-top: 4px;
+}
+
+.report-link:hover {
+  text-decoration: underline;
+}
+
+.seller-icon {
+  height: 40px;
+  width: 40px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.seller-icon:hover {
+  opacity: 0.8;
+}
+
+/* Main Content */
+.main-content {
+  padding: 24px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Dashboard Card */
+.dashboard-card {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card:focus {
+  outline: 2px solid #676ed7;
+  outline-offset: 2px;
+}
+
+.icon-wrapper {
+  margin-right: 16px;
+}
+
+.icon-container {
+  background-color: #dbeafe;
+  padding: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-container .icon {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  color: #676ed7;
+}
+
+.card-content {
+  flex: 1;
+}
+
+.card-title {
+  color: #676ed7;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.card-description {
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 1200px) {
+  .top-header-content,
+  .header-wrapper {
+    padding: 8px 16px;
+  }
+  
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .top-header-content,
+  .header-wrapper {
+    flex-direction: column;
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .left-section,
+  .download-links {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .logo-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .header-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-progress,
+  .progress-bar {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .download-links {
+    gap: 8px;
+  }
+
+  .download-link,
+  .email-info,
+  .user-info {
+    width: 100%;
+  }
+}
+
+
+
+

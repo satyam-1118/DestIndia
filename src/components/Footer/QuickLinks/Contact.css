@@ -1,0 +1,72 @@
+/* General Contact Page Styles */
+.contact-page {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .contact-page h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .contact-page p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .contact-page ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+  }
+  
+  .contact-page ul li {
+    font-size: 16px;
+    color: #666;
+    margin: 10px 0;
+    padding-left: 20px;
+    position: relative;
+  }
+  
+  .contact-page ul li::before {
+    content: "📍";
+    color: #007bff;
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  
+  .contact-page .highlight {
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .contact-page {
+      padding: 20px;
+    }
+  
+    .contact-page h1 {
+      font-size: 28px;
+    }
+  
+    .contact-page p {
+      font-size: 16px;
+    }
+  
+    .contact-page ul li {
+      font-size: 14px;
+    }
+  }
+  

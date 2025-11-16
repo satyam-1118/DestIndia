@@ -1,0 +1,182 @@
+.order-management {
+    padding: 24px;
+    background-color: #f9fafb;
+    min-height: 100vh;
+  }
+  
+  .search-section {
+    margin-bottom: 24px;
+  }
+  
+  .search-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .search-select {
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background-color: white;
+  }
+  
+  .search-input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background-color: white;
+  }
+  
+  .search-button {
+    padding: 8px 16px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .search-button:hover {
+    background-color: #2563eb;
+  }
+  
+  .recent-button {
+    padding: 8px 16px;
+    background-color: #dbeafe;
+    color: #3b82f6;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .recent-button:hover {
+    background-color: #bfdbfe;
+  }
+  
+  .vendor-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background-color: white;
+  }
+  
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .order-card {
+    position: relative;
+    padding: 16px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .order-card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border-color: #3b82f6;
+  }
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .card-icon {
+    color: #3b82f6;
+  }
+  
+  .count-badge {
+    background-color: #3b82f6;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    animation: fadeIn 0.2s ease-in-out;
+  }
+  
+  .dropdown-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+  }
+  
+  .dropdown-item:last-child {
+    border-bottom: none;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #f3f4f6;
+    color: #3b82f6;
+  }
+  
+  .eway-section {
+    margin-top: 16px;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .search-row {
+      flex-direction: column;
+    }
+    
+    .search-select,
+    .search-input,
+    .search-button,
+    .recent-button {
+      width: 100%;
+    }
+    
+    .cards-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .dropdown-menu {
+      position: absolute;
+      width: calc(100% - 2px);
+      left: 1px;
+    }
+  }
